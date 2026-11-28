@@ -50,7 +50,7 @@ docs/                        設計・トークン節約・演習・チートシ
 前提: Node.js 20+、GitHub Copilot CLI（`npm install -g @github/copilot`）、Copilot のライセンス。
 
 ```bash
-git clone https://github.com/<you>/agentic-dev-dojo.git
+git clone https://github.com/MasserKato/agentic-dev-dojo.git
 cd agentic-dev-dojo
 npm test                      # サンプルアプリのテスト（依存インストール不要）
 npm run map                   # docs/repo-map.md を再生成（エージェントの探索コスト削減用）
