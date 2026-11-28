@@ -1,0 +1,21 @@
+{
+  "name": "agentic-dev-dojo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Partner / PM / Worker の 3 レイヤー AI 駆動開発を練習するためのリポジトリ",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "tasklite": "app/src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test --test-reporter=dot \"app/test/**/*.test.js\"",
+    "test:verbose": "node --test \"app/test/**/*.test.js\"",
+    "tasklite": "node app/src/cli.js",
+    "map": "node scripts/repo-map.mjs",
+    "budget": "node scripts/context-budget.mjs"
+  }
+}
